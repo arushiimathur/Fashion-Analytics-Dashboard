@@ -6,8 +6,6 @@
 #
 #    https://shiny.posit.co/
 
-install.packages(c("shiny", "bslib", "ggplot2", "dplyr", "plotly"))
-
 df = read.csv("fashion_boutique_dataset.csv", header = T)
 
 library(shiny)
